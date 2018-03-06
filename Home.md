@@ -8,8 +8,3 @@ Welcome to the RPFNoSQL wiki! An rvExtension designed to allow users to read/wri
 Coming Soon
 
 ***
-
-**Extension Usage.**
-
-`"RPFNoSQL" callExtension "<command:param>"`
-***
